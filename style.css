@@ -78,3 +78,8 @@ h1{font:720 clamp(44px,5.25vw,72px)/1.08 var(--sans);letter-spacing:-.06em;color
 @media(min-width:761px){.hero h1{font-size:clamp(43px,4.5vw,65px)}}
 @media(max-width:760px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-visual{width:min(100%,560px);aspect-ratio:1.3}}
 @media(max-width:480px){.hero-visual{aspect-ratio:1.19}.hero-phone,.design-label{right:2%}}
+
+/* Center each project preview within its illustration panel. */
+.project-visual{display:flex;align-items:center;justify-content:center}.project-preview{flex:0 0 70%;width:70%;max-width:70%}
+@media(max-width:760px){.project-preview{flex-basis:79%;width:79%;max-width:79%}}
+@media(max-width:480px){.project-preview{flex-basis:74%;width:74%;max-width:74%}}
